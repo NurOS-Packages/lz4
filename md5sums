@@ -1,0 +1,10 @@
+d5595942c5767d3f3f3ce0f589b6cb3a  data/usr/lib/pkgconfig/liblz4.pc
+9d8186781f360ec65c5d1b8ddf0edeaf  data/usr/lib/liblz4.a
+d6e1a878d400dd24f576f5a501ed2f2e  data/usr/lib/liblz4.so.1.10.0
+af11028a38f29ec206b56c04c9c1bf92  data/usr/include/lz4frame_static.h
+a8c2e85774ed8be4fee015b8470f5216  data/usr/include/lz4file.h
+12ebc23f2dd08a9e888b50f1c5dffaf5  data/usr/include/lz4.h
+d0f98b6d12e26468b94e6624b2112dca  data/usr/include/lz4hc.h
+ce986ce314ac4ab80260a876488873bd  data/usr/include/lz4frame.h
+cf29711e131a3c659f68810a58c6975c  data/usr/bin/lz4
+6c4c34b2a2ff706d806a4f3b89fc9f35  data/usr/share/man/man1/lz4.1
